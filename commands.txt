@@ -1,0 +1,5 @@
+pip install opencv-python speechrecognition pyaudio numpy
+
+
+conda create --name wheelchair python=3.12
+conda activate wheelchair

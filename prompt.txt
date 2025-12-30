@@ -1,0 +1,6 @@
+i want to develop a wheelchair project in which i like to use AruCo markers for the navigation. the wheelchair will have the option for speach recognition where the model is always listening for a activate word like "hey wheelchair" then the wheelchir will active and listen to what the user tells and extract the location to go, if the user tells : hey wheelchair go to kitchen" the model should select the destination as kitchen and start navigating to kitchen using the aruco markers as the location indicator. 
+
+for each room their will be dedicated aruco markers.
+
+
+make me a sample code for this project where i want to open the camera window always and wake and listen when the keyword is hered
